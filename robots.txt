@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-SITEMAP: http://culvercitywindshieldrepair.com/sitemap.xml
+
+Sitemap: https://culvercitywindshieldrepair.com/sitemap.xml

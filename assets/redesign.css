@@ -21,3 +21,6 @@
   .quote-iframe-wrap iframe{height:1850px}
   .contact-info-panel,.quote-form-card{padding:18px}
 }
+
+/* SEO: footer headings converted from h4 */
+footer .footer-heading{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:0 0 15px;font-weight:700;line-height:1.3}
